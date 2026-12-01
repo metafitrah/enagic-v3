@@ -137,10 +137,7 @@ function createDefaultBlock(type: CustomBlockType): CustomBlock {
         type,
         theme: 'dark',
         title: '',
-        rawHtml:
-       '<div style="padding:20px;border-radius:12px;background:rgba(201,158,83,0.1);border:1px solid rgba(201,158,83,0.35);text-align:center;">
-  <p style="margin:0;font-weight:700;color:#e7c98c;">Blok HTML Kustom Siap Diedit</p>
-</div>',
+        rawHtml: '<div style="padding:20px;border-radius:12px;background:rgba(201,158,83,0.1);border:1px solid rgba(201,158,83,0.35);text-align:center;"><p style="margin:0;font-weight:700;color:#e7c98c;">Blok HTML Kustom Siap Diedit</p></div>',
       };
     case 'text':
       return {
